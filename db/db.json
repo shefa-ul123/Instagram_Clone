@@ -1,0 +1,141 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "sarah_lee",
+        "profilePic": "src/assets/user1.jpg"
+      },
+      "image": "src/assets/image 1.jpg",
+      "caption": "Enjoying my own time! #selflove",
+      "likes": 245,
+      "isLiked": false,
+      "comments": [
+        {
+          "id": 1,
+          "username": "loyal_queen",
+          "text": "worth_it"
+        },
+        {
+          "id": 2,
+          "username": "X_queen",
+          "text": "Calming😍"
+        }
+      ],
+      "timestamp": "2026-02-15T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "travel_with_me",
+        "profilePic": "src/assets/user2.jpg"
+      },
+      "image": "src/assets/image 2.jpg",
+      "caption": "Beach vibes 🌊☀️",
+      "likes": 980,
+      "isLiked": true,
+      "comments": [
+        {
+          "id": 1,
+          "username": "sunset_lover",
+          "text": "This is beautiful!"
+        }
+      ],
+      "timestamp": "2026-02-14T15:45:00Z"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "fitness_daily",
+        "profilePic": "src/assets/user3.jpg"
+      },
+      "image": "src/assets/image 3.jpg",
+      "caption": "Morning workout done 💪🔥",
+      "likes": 520,
+      "isLiked": false,
+      "comments": [],
+      "timestamp": "2026-02-13T07:20:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "sarah_lee",
+    "profilePic": "src/assets/user1.jpg"
+  },
+  "suggestions": [
+    {
+      "id": 101,
+      "username": "sarah_lee",
+      "profilePic": "src/assets/user1.jpg"
+    },
+    {
+      "id": 102,
+      "username": "travel_with_me",
+      "profilePic": "src/assets/user2.jpg"
+    },
+    {
+      "id": 103,
+      "username": "fitness_daily",
+      "profilePic": "src/assets/user3.jpg"
+    },
+    {
+      "id": 104,
+      "username": "1_soul",
+      "profilePic": "src/assets/user3.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "sarah_lee",
+        "profilePic": "src/assets/user1.jpg"
+      },
+      "image": "/src/assets/story 1.jpg"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "travel_with_me",
+        "profilePic": "src/assets/user2.jpg"
+      },
+      "image": "/src/assets/story 2.jpg"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "fitness_daily",
+        "profilePic": "src/assets/user3.jpg"
+      },
+      "image": "/src/assets/story 3.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": 104,
+      "username": "1_soul",
+      "profilePic": "src/assets/user3.jpg"
+    },
+    {
+      "username": "fitness_daily",
+      "profilePic": "src/assets/user3.jpg",
+      "id": 105
+    },
+    {
+      "username": "sarah_lee",
+      "profilePic": "src/assets/user1.jpg",
+      "id": 107
+    },
+    {
+      "username": "travel_with_me",
+      "profilePic": "src/assets/user2.jpg",
+      "id": 108
+    }
+  ]
+}
